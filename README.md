@@ -2,6 +2,10 @@
 
 I'm an ECE student at Georgia Tech, but more importantly I really just like to build things.
 
+<p align="center">
+  <img src=".images/bento.png" alt="Projects collage" width="100%">
+</p>
+
 Working at the collision of hardware and software is my passion, I love to create magical user experiences that make cutting edge technology accessible and enjoyable for everyone.
 
 **Electrical Design** | **Computer Vision & ML** | **Robotics & Autonomous Systems** | **Drones/UAVs**
