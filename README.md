@@ -1,6 +1,8 @@
 # Hi, I'm Ari!
 
-I'm an ECE student at Georgia Tech who likes to build things that really shouldn't work. Working at the intersection of hardware and software is my passion, I aspire to create valuable and magical user experiences that make cutting edge technology accessable to everyone.
+I'm an ECE student at Georgia Tech, but more importantly I really just like to build things.
+
+Working at the collision of hardware and software is my passion, I love to create magical user experiences that make cutting edge technology accessible and enjoyable for everyone.
 
 **Electrical Design** | **Computer Vision & ML** | **Robotics & Autonomous Systems** | **Drones/UAVs**
 
@@ -8,6 +10,3 @@ I'm an ECE student at Georgia Tech who likes to build things that really shouldn
 ---
 
 *"To ask the right question is harder than to answer it." — George Cantor*
-
-![Stats](./profile/stats.svg)
-![Top Languages](./profile/top-langs.svg)
